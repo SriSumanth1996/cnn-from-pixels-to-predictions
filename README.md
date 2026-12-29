@@ -10,7 +10,7 @@ I built this interactive walkthrough to follow what happens in between. We’ll 
 
 ## Open the visualisation
 
-Download the repository using **Code → Download ZIP**, extract it and open [index.html](./index.html) in a desktop browser. The lesson runs without a build step or a Python environment.
+The entire lesson fits in one HTML file. Select [CNN - Let's Visualize.html](./CNN%20-%20Let%27s%20Visualize.html) in this repository, click **Download raw file**, then double-click the saved file to open it in your browser. No installation or setup is required.
 
 Use **←** and **→** to move between stages, **Home** to restart, or select a stage directly. In *Pixels* and *Channels*, hover over the image to inspect a region.
 
@@ -93,7 +93,7 @@ I chose illustrative weights so you can inspect the arithmetic. In a trained CNN
 ## Teaching and technical notes
 
 - **Jump to a stage.** Append `#step=6` to the page URL for convolution or `#step=11` for global average pooling.
-- **Source.** The HTML, CSS, JavaScript, Canvas visualisation and embedded photograph are in `index.html`.
+- **Source.** The HTML, CSS, JavaScript, Canvas visualisation and embedded photograph are in `CNN - Let's Visualize.html`.
 - **External resources.** The page loads Inter from Google Fonts and KaTeX from jsDelivr for mathematical notation.
 
 ---
