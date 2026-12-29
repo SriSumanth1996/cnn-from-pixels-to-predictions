@@ -1,6 +1,8 @@
 # Convolutional Neural Networks — From Pixels to Predictions
 
-**To us, this is a car. What does the network receive?**
+**To us, it is a car. To a Convolutional Neural Network, it begins as three matrices of numbers. How does one lead to the other?**
+
+<img width="1663" height="659" alt="Image" src="https://github.com/user-attachments/assets/d4520b8e-29c4-4673-a4da-bed04e434535" />
 
 A photograph, 768 pixels wide and 432 pixels high. Each pixel has three colour values. That gives us **995,328 numbers**.
 
